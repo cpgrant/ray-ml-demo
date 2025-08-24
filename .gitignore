@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.env
+.venv/
+*.log
+
+# Ray
+ray_results/
+out_csv/
+out_parquet/
+tmp/
+tmp*/ 
+/private/tmp/ray/
+
+# OS
+.DS_Store

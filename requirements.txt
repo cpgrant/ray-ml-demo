@@ -1,0 +1,6 @@
+ray[data]==2.48.0
+ray[serve]==2.48.0
+torch
+pandas
+pyarrow
+tqdm
